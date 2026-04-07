@@ -28,7 +28,7 @@ public class CheckoutServlet extends HttpServlet {
             RequestDispatcher rd = req.getRequestDispatcher("payment.html");
             rd.include(req, res);
             StoreUtil.setActiveTab(pw, "cart");
-            pw.println("Total Amount<span class=\"price\" style=\"color: black\"><b>&#8377; "
+            pw.println("Total Amount<span class=\"price\" style=\"color: black\"><b>&#8377 // TODO: Consider extracting as named constant; "
                     + req.getSession().getAttribute("amountToPay")
                     + "</b></span>");
 
@@ -40,6 +40,7 @@ public class CheckoutServlet extends HttpServlet {
                     + " </div>\r\n"
                     + " </div>");
         } catch (Exception e) {
+            // TODO: Consider using more specific exception types {
             e.printStackTrace();
         }
     }

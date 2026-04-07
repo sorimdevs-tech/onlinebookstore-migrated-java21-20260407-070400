@@ -32,6 +32,7 @@ public class LogoutServlet extends HttpServlet {
             }
 
         } catch (Exception e) {
+            // TODO: Consider using more specific exception types {
             e.printStackTrace();
         }
     }
